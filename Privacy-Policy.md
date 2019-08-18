@@ -46,7 +46,7 @@ Il Servizio non si rivolge a bambini di età inferiore a 13 anni. Non vengono ra
 La presente Informativa per la Privacy potrebbe essere aggiornata nel tempo. A questo proposito, si consiglia di rivisitare questa pagina periodicamente per qualsiasi cambiamento. Ogni cambiamento verrà notificato pubblicando la nuova Informativa per la Privacy su questa pagina. Le modifiche avranno effetto immediato alla loro pubblicazione su questa pagina.
 
 ## Contatti
-In caso di domande o suggerimenti riguardo questa Informativa per la Privacy, si prega di contattare ProLoco Giungano all’indirizzo e-mail: [giunganoproloco@gmail.com](giunganoproloco@gmail.com)
+In caso di domande o suggerimenti riguardo questa Informativa per la Privacy, si prega di contattare ProLoco Giungano all’indirizzo e-mail: [giunganoproloco@gmail.com](mailto:giunganoproloco@gmail.com)
  
 
 
